@@ -1,0 +1,1987 @@
+Listagem de caminhos de pasta para o volume Novo volume
+O n�mero de s�rie do volume � 24FB-DCC4
+D:.
+�   .gitignore
+�   components.json
+�   next-env.d.ts
+�   next.config.mjs
+�   package-lock.json
+�   package.json
+�   pnpm-lock.yaml
+�   postcss.config.mjs
+�   TREE
+�   tsconfig.json
+�   �   �       �   CartesianUtils.js
+�   �   �       �   ChartUtils.js
+�   �   �       �   Constants.js
+�   �   �       �   CssPrefixUtils.js
+�   �   �       �   DataUtils.js
+�   �   �       �   DetectReferenceElementsDomain.js
+�   �   �       �   DOMUtils.js
+�   �   �       �   Events.js
+�   �   �       �   FunnelUtils.js
+�   �   �       �   getEveryNthWithCondition.js
+�   �   �       �   getLegendProps.js
+�   �   �       �   Global.js
+�   �   �       �   IfOverflowMatches.js
+�   �   �       �   isDomainSpecifiedByUser.js
+�   �   �       �   LogUtils.js
+�   �   �       �   PolarUtils.js
+�   �   �       �   RadialBarUtils.js
+�   �   �       �   ReactUtils.js
+�   �   �       �   ReduceCSSCalc.js
+�   �   �       �   ScatterUtils.js
+�   �   �       �   ShallowEqual.js
+�   �   �       �   TickUtils.js
+�   �   �       �   types.js
+�   �   �       �   
+�   �   �       +---cursor
+�   �   �       �       getCursorPoints.js
+�   �   �       �       getCursorRectangle.js
+�   �   �       �       getRadialCursorPoints.js
+�   �   �       �       
+�   �   �       +---payload
+�   �   �       �       getUniqPayload.js
+�   �   �       �       
+�   �   �       +---tooltip
+�   �   �               translate.js
+�   �   �               
+�   �   +---types
+�   �   �   �   index.d.ts
+�   �   �   �   
+�   �   �   +---cartesian
+�   �   �   �       Area.d.ts
+�   �   �   �       Bar.d.ts
+�   �   �   �       Brush.d.ts
+�   �   �   �       CartesianAxis.d.ts
+�   �   �   �       CartesianGrid.d.ts
+�   �   �   �       ErrorBar.d.ts
+�   �   �   �       getEquidistantTicks.d.ts
+�   �   �   �       getTicks.d.ts
+�   �   �   �       Line.d.ts
+�   �   �   �       ReferenceArea.d.ts
+�   �   �   �       ReferenceDot.d.ts
+�   �   �   �       ReferenceLine.d.ts
+�   �   �   �       Scatter.d.ts
+�   �   �   �       XAxis.d.ts
+�   �   �   �       YAxis.d.ts
+�   �   �   �       ZAxis.d.ts
+�   �   �   �       
+�   �   �   +---chart
+�   �   �   �       AccessibilityManager.d.ts
+�   �   �   �       AreaChart.d.ts
+�   �   �   �       BarChart.d.ts
+�   �   �   �       ComposedChart.d.ts
+�   �   �   �       FunnelChart.d.ts
+�   �   �   �       generateCategoricalChart.d.ts
+�   �   �   �       LineChart.d.ts
+�   �   �   �       PieChart.d.ts
+�   �   �   �       RadarChart.d.ts
+�   �   �   �       RadialBarChart.d.ts
+�   �   �   �       Sankey.d.ts
+�   �   �   �       ScatterChart.d.ts
+�   �   �   �       SunburstChart.d.ts
+�   �   �   �       Treemap.d.ts
+�   �   �   �       types.d.ts
+�   �   �   �       
+�   �   �   +---component
+�   �   �   �       Cell.d.ts
+�   �   �   �       Cursor.d.ts
+�   �   �   �       Customized.d.ts
+�   �   �   �       DefaultLegendContent.d.ts
+�   �   �   �       DefaultTooltipContent.d.ts
+�   �   �   �       Label.d.ts
+�   �   �   �       LabelList.d.ts
+�   �   �   �       Legend.d.ts
+�   �   �   �       ResponsiveContainer.d.ts
+�   �   �   �       Text.d.ts
+�   �   �   �       Tooltip.d.ts
+�   �   �   �       TooltipBoundingBox.d.ts
+�   �   �   �       
+�   �   �   +---container
+�   �   �   �       Layer.d.ts
+�   �   �   �       Surface.d.ts
+�   �   �   �       
+�   �   �   +---context
+�   �   �   �       chartLayoutContext.d.ts
+�   �   �   �       
+�   �   �   +---numberAxis
+�   �   �   �       Funnel.d.ts
+�   �   �   �       
+�   �   �   +---polar
+�   �   �   �       Pie.d.ts
+�   �   �   �       PolarAngleAxis.d.ts
+�   �   �   �       PolarGrid.d.ts
+�   �   �   �       PolarRadiusAxis.d.ts
+�   �   �   �       Radar.d.ts
+�   �   �   �       RadialBar.d.ts
+�   �   �   �       types.d.ts
+�   �   �   �       
+�   �   �   +---shape
+�   �   �   �       Cross.d.ts
+�   �   �   �       Curve.d.ts
+�   �   �   �       Dot.d.ts
+�   �   �   �       Polygon.d.ts
+�   �   �   �       Rectangle.d.ts
+�   �   �   �       Sector.d.ts
+�   �   �   �       Symbols.d.ts
+�   �   �   �       Trapezoid.d.ts
+�   �   �   �       
+�   �   �   +---util
+�   �   �       �   ActiveShapeUtils.d.ts
+�   �   �       �   BarUtils.d.ts
+�   �   �       �   calculateViewBox.d.ts
+�   �   �       �   CartesianUtils.d.ts
+�   �   �       �   ChartUtils.d.ts
+�   �   �       �   Constants.d.ts
+�   �   �       �   CssPrefixUtils.d.ts
+�   �   �       �   DataUtils.d.ts
+�   �   �       �   DetectReferenceElementsDomain.d.ts
+�   �   �       �   DOMUtils.d.ts
+�   �   �       �   Events.d.ts
+�   �   �       �   FunnelUtils.d.ts
+�   �   �       �   getEveryNthWithCondition.d.ts
+�   �   �       �   getLegendProps.d.ts
+�   �   �       �   Global.d.ts
+�   �   �       �   IfOverflowMatches.d.ts
+�   �   �       �   isDomainSpecifiedByUser.d.ts
+�   �   �       �   LogUtils.d.ts
+�   �   �       �   PolarUtils.d.ts
+�   �   �       �   RadialBarUtils.d.ts
+�   �   �       �   ReactUtils.d.ts
+�   �   �       �   ReduceCSSCalc.d.ts
+�   �   �       �   ScatterUtils.d.ts
+�   �   �       �   ShallowEqual.d.ts
+�   �   �       �   TickUtils.d.ts
+�   �   �       �   types.d.ts
+�   �   �       �   
+�   �   �       +---cursor
+�   �   �       �       getCursorPoints.d.ts
+�   �   �       �       getCursorRectangle.d.ts
+�   �   �       �       getRadialCursorPoints.d.ts
+�   �   �       �       
+�   �   �       +---payload
+�   �   �       �       getUniqPayload.d.ts
+�   �   �       �       
+�   �   �       +---tooltip
+�   �   �               translate.d.ts
+�   �   �               
+�   �   +---umd
+�   �           Recharts.js
+�   �           Recharts.js.LICENSE.txt
+�   �           Recharts.js.map
+�   �           report.html
+�   �           
+�   +---recharts-scale
+�   �   �   CHANGELOG.md
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---es6
+�   �   �   �   getNiceTickValues.js
+�   �   �   �   index.js
+�   �   �   �   
+�   �   �   +---util
+�   �   �           arithmetic.js
+�   �   �           utils.js
+�   �   �           
+�   �   +---lib
+�   �   �   �   getNiceTickValues.js
+�   �   �   �   index.js
+�   �   �   �   
+�   �   �   +---util
+�   �   �           arithmetic.js
+�   �   �           utils.js
+�   �   �           
+�   �   +---src
+�   �   �   �   getNiceTickValues.js
+�   �   �   �   index.js
+�   �   �   �   
+�   �   �   +---util
+�   �   �           arithmetic.js
+�   �   �           utils.js
+�   �   �           
+�   �   +---umd
+�   �           RechartsScale.js
+�   �           RechartsScale.min.js
+�   �           RechartsScale.min.js.LICENSE.txt
+�   �           
+�   +---scheduler
+�   �   �   index.js
+�   �   �   index.native.js
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   unstable_mock.js
+�   �   �   unstable_post_task.js
+�   �   �   
+�   �   +---cjs
+�   �           scheduler-unstable_mock.development.js
+�   �           scheduler-unstable_mock.production.js
+�   �           scheduler-unstable_post_task.development.js
+�   �           scheduler-unstable_post_task.production.js
+�   �           scheduler.development.js
+�   �           scheduler.native.development.js
+�   �           scheduler.native.production.js
+�   �           scheduler.production.js
+�   �           
+�   +---semver
+�   �   �   index.js
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   preload.js
+�   �   �   range.bnf
+�   �   �   README.md
+�   �   �   
+�   �   +---bin
+�   �   �       semver.js
+�   �   �       
+�   �   +---classes
+�   �   �       comparator.js
+�   �   �       index.js
+�   �   �       range.js
+�   �   �       semver.js
+�   �   �       
+�   �   +---functions
+�   �   �       clean.js
+�   �   �       cmp.js
+�   �   �       coerce.js
+�   �   �       compare-build.js
+�   �   �       compare-loose.js
+�   �   �       compare.js
+�   �   �       diff.js
+�   �   �       eq.js
+�   �   �       gt.js
+�   �   �       gte.js
+�   �   �       inc.js
+�   �   �       lt.js
+�   �   �       lte.js
+�   �   �       major.js
+�   �   �       minor.js
+�   �   �       neq.js
+�   �   �       parse.js
+�   �   �       patch.js
+�   �   �       prerelease.js
+�   �   �       rcompare.js
+�   �   �       rsort.js
+�   �   �       satisfies.js
+�   �   �       sort.js
+�   �   �       valid.js
+�   �   �       
+�   �   +---internal
+�   �   �       constants.js
+�   �   �       debug.js
+�   �   �       identifiers.js
+�   �   �       lrucache.js
+�   �   �       parse-options.js
+�   �   �       re.js
+�   �   �       
+�   �   +---ranges
+�   �           gtr.js
+�   �           intersects.js
+�   �           ltr.js
+�   �           max-satisfying.js
+�   �           min-satisfying.js
+�   �           min-version.js
+�   �           outside.js
+�   �           simplify.js
+�   �           subset.js
+�   �           to-comparators.js
+�   �           valid.js
+�   �           
+�   +---server-only
+�   �       empty.js
+�   �       index.js
+�   �       package.json
+�   �       
+�   +---sharp
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---install
+�   �   �       build.js
+�   �   �       check.js
+�   �   �       
+�   �   +---lib
+�   �   �       channel.js
+�   �   �       colour.js
+�   �   �       composite.js
+�   �   �       constructor.js
+�   �   �       index.d.ts
+�   �   �       index.js
+�   �   �       input.js
+�   �   �       is.js
+�   �   �       libvips.js
+�   �   �       operation.js
+�   �   �       output.js
+�   �   �       resize.js
+�   �   �       sharp.js
+�   �   �       utility.js
+�   �   �       
+�   �   +---src
+�   �           binding.gyp
+�   �           common.cc
+�   �           common.h
+�   �           metadata.cc
+�   �           metadata.h
+�   �           operations.cc
+�   �           operations.h
+�   �           pipeline.cc
+�   �           pipeline.h
+�   �           sharp.cc
+�   �           stats.cc
+�   �           stats.h
+�   �           utilities.cc
+�   �           utilities.h
+�   �           
+�   +---sonner
+�   �   �   LICENSE.md
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �           index.d.ts
+�   �           index.js
+�   �           index.js.map
+�   �           index.mjs
+�   �           index.mjs.map
+�   �           styles.css
+�   �           
+�   +---source-map-js
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   source-map.d.ts
+�   �   �   source-map.js
+�   �   �   
+�   �   +---lib
+�   �           array-set.js
+�   �           base64-vlq.js
+�   �           base64.js
+�   �           binary-search.js
+�   �           mapping-list.js
+�   �           quick-sort.js
+�   �           source-map-consumer.d.ts
+�   �           source-map-consumer.js
+�   �           source-map-generator.d.ts
+�   �           source-map-generator.js
+�   �           source-node.d.ts
+�   �           source-node.js
+�   �           util.js
+�   �           
+�   +---styled-jsx
+�   �   �   babel-test.js
+�   �   �   babel.js
+�   �   �   css.d.ts
+�   �   �   css.js
+�   �   �   global.d.ts
+�   �   �   index.d.ts
+�   �   �   index.js
+�   �   �   license.md
+�   �   �   macro.d.ts
+�   �   �   macro.js
+�   �   �   package.json
+�   �   �   readme.md
+�   �   �   style.d.ts
+�   �   �   style.js
+�   �   �   webpack.js
+�   �   �   
+�   �   +---dist
+�   �   �   +---babel
+�   �   �   �       index.js
+�   �   �   �       
+�   �   �   +---index
+�   �   �   �       index.js
+�   �   �   �       
+�   �   �   +---webpack
+�   �   �           index.js
+�   �   �           
+�   �   +---lib
+�   �           style-transform.js
+�   �           stylesheet.js
+�   �           
+�   +---tailwind-merge
+�   �   �   LICENSE.md
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �   �   �   bundle-cjs.js
+�   �   �   �   bundle-cjs.js.map
+�   �   �   �   bundle-mjs.mjs
+�   �   �   �   bundle-mjs.mjs.map
+�   �   �   �   types.d.ts
+�   �   �   �   
+�   �   �   +---es5
+�   �   �           bundle-cjs.js
+�   �   �           bundle-cjs.js.map
+�   �   �           bundle-mjs.mjs
+�   �   �           bundle-mjs.mjs.map
+�   �   �           
+�   �   +---src
+�   �       �   index.ts
+�   �       �   
+�   �       +---lib
+�   �               class-group-utils.ts
+�   �               config-utils.ts
+�   �               create-tailwind-merge.ts
+�   �               default-config.ts
+�   �               extend-tailwind-merge.ts
+�   �               from-theme.ts
+�   �               lru-cache.ts
+�   �               merge-classlist.ts
+�   �               merge-configs.ts
+�   �               parse-class-name.ts
+�   �               sort-modifiers.ts
+�   �               tw-join.ts
+�   �               tw-merge.ts
+�   �               types.ts
+�   �               utils.ts
+�   �               validators.ts
+�   �               
+�   +---tailwindcss
+�   �   �   index.css
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   preflight.css
+�   �   �   README.md
+�   �   �   theme.css
+�   �   �   utilities.css
+�   �   �   
+�   �   +---dist
+�   �           chunk-CT46QCH7.mjs
+�   �           chunk-GFBUASX3.mjs
+�   �           chunk-HTB5LLOP.mjs
+�   �           colors-b_6i0Oi7.d.ts
+�   �           colors.d.mts
+�   �           colors.d.ts
+�   �           colors.js
+�   �           colors.mjs
+�   �           default-theme.d.mts
+�   �           default-theme.d.ts
+�   �           default-theme.js
+�   �           default-theme.mjs
+�   �           flatten-color-palette.d.mts
+�   �           flatten-color-palette.d.ts
+�   �           flatten-color-palette.js
+�   �           flatten-color-palette.mjs
+�   �           lib.d.mts
+�   �           lib.d.ts
+�   �           lib.js
+�   �           lib.mjs
+�   �           plugin.d.mts
+�   �           plugin.d.ts
+�   �           plugin.js
+�   �           plugin.mjs
+�   �           resolve-config-BIFUA2FY.d.ts
+�   �           resolve-config-QUZ9b-Gn.d.mts
+�   �           types-CJYAW1ql.d.mts
+�   �           
+�   +---tailwindcss-animate
+�   �       index.d.ts
+�   �       index.js
+�   �       LICENSE
+�   �       package.json
+�   �       README.md
+�   �       
+�   +---tapable
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   tapable.d.ts
+�   �   �   
+�   �   +---lib
+�   �           AsyncParallelBailHook.js
+�   �           AsyncParallelHook.js
+�   �           AsyncSeriesBailHook.js
+�   �           AsyncSeriesHook.js
+�   �           AsyncSeriesLoopHook.js
+�   �           AsyncSeriesWaterfallHook.js
+�   �           Hook.js
+�   �           HookCodeFactory.js
+�   �           HookMap.js
+�   �           index.js
+�   �           MultiHook.js
+�   �           SyncBailHook.js
+�   �           SyncHook.js
+�   �           SyncLoopHook.js
+�   �           SyncWaterfallHook.js
+�   �           util-browser.js
+�   �           
+�   +---tiny-invariant
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �   �   �   tiny-invariant.cjs.js
+�   �   �   �   tiny-invariant.d.ts
+�   �   �   �   tiny-invariant.esm.js
+�   �   �   �   tiny-invariant.js
+�   �   �   �   tiny-invariant.min.js
+�   �   �   �   
+�   �   �   +---esm
+�   �   �           package.json
+�   �   �           tiny-invariant.d.ts
+�   �   �           tiny-invariant.js
+�   �   �           
+�   �   +---src
+�   �           tiny-invariant.flow.js
+�   �           tiny-invariant.ts
+�   �           
+�   +---tslib
+�   �   �   CopyrightNotice.txt
+�   �   �   LICENSE.txt
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   SECURITY.md
+�   �   �   tslib.d.ts
+�   �   �   tslib.es6.html
+�   �   �   tslib.es6.js
+�   �   �   tslib.es6.mjs
+�   �   �   tslib.html
+�   �   �   tslib.js
+�   �   �   
+�   �   +---modules
+�   �           index.d.ts
+�   �           index.js
+�   �           package.json
+�   �           
+�   +---tw-animate-css
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �           tw-animate.css
+�   �           
+�   +---typescript
+�   �   �   LICENSE.txt
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   SECURITY.md
+�   �   �   ThirdPartyNoticeText.txt
+�   �   �   
+�   �   +---bin
+�   �   �       tsc
+�   �   �       tsserver
+�   �   �       
+�   �   +---lib
+�   �       �   lib.d.ts
+�   �       �   lib.decorators.d.ts
+�   �       �   lib.decorators.legacy.d.ts
+�   �       �   lib.dom.asynciterable.d.ts
+�   �       �   lib.dom.d.ts
+�   �       �   lib.dom.iterable.d.ts
+�   �       �   lib.es2015.collection.d.ts
+�   �       �   lib.es2015.core.d.ts
+�   �       �   lib.es2015.d.ts
+�   �       �   lib.es2015.generator.d.ts
+�   �       �   lib.es2015.iterable.d.ts
+�   �       �   lib.es2015.promise.d.ts
+�   �       �   lib.es2015.proxy.d.ts
+�   �       �   lib.es2015.reflect.d.ts
+�   �       �   lib.es2015.symbol.d.ts
+�   �       �   lib.es2015.symbol.wellknown.d.ts
+�   �       �   lib.es2016.array.include.d.ts
+�   �       �   lib.es2016.d.ts
+�   �       �   lib.es2016.full.d.ts
+�   �       �   lib.es2016.intl.d.ts
+�   �       �   lib.es2017.arraybuffer.d.ts
+�   �       �   lib.es2017.d.ts
+�   �       �   lib.es2017.date.d.ts
+�   �       �   lib.es2017.full.d.ts
+�   �       �   lib.es2017.intl.d.ts
+�   �       �   lib.es2017.object.d.ts
+�   �       �   lib.es2017.sharedmemory.d.ts
+�   �       �   lib.es2017.string.d.ts
+�   �       �   lib.es2017.typedarrays.d.ts
+�   �       �   lib.es2018.asyncgenerator.d.ts
+�   �       �   lib.es2018.asynciterable.d.ts
+�   �       �   lib.es2018.d.ts
+�   �       �   lib.es2018.full.d.ts
+�   �       �   lib.es2018.intl.d.ts
+�   �       �   lib.es2018.promise.d.ts
+�   �       �   lib.es2018.regexp.d.ts
+�   �       �   lib.es2019.array.d.ts
+�   �       �   lib.es2019.d.ts
+�   �       �   lib.es2019.full.d.ts
+�   �       �   lib.es2019.intl.d.ts
+�   �       �   lib.es2019.object.d.ts
+�   �       �   lib.es2019.string.d.ts
+�   �       �   lib.es2019.symbol.d.ts
+�   �       �   lib.es2020.bigint.d.ts
+�   �       �   lib.es2020.d.ts
+�   �       �   lib.es2020.date.d.ts
+�   �       �   lib.es2020.full.d.ts
+�   �       �   lib.es2020.intl.d.ts
+�   �       �   lib.es2020.number.d.ts
+�   �       �   lib.es2020.promise.d.ts
+�   �       �   lib.es2020.sharedmemory.d.ts
+�   �       �   lib.es2020.string.d.ts
+�   �       �   lib.es2020.symbol.wellknown.d.ts
+�   �       �   lib.es2021.d.ts
+�   �       �   lib.es2021.full.d.ts
+�   �       �   lib.es2021.intl.d.ts
+�   �       �   lib.es2021.promise.d.ts
+�   �       �   lib.es2021.string.d.ts
+�   �       �   lib.es2021.weakref.d.ts
+�   �       �   lib.es2022.array.d.ts
+�   �       �   lib.es2022.d.ts
+�   �       �   lib.es2022.error.d.ts
+�   �       �   lib.es2022.full.d.ts
+�   �       �   lib.es2022.intl.d.ts
+�   �       �   lib.es2022.object.d.ts
+�   �       �   lib.es2022.regexp.d.ts
+�   �       �   lib.es2022.string.d.ts
+�   �       �   lib.es2023.array.d.ts
+�   �       �   lib.es2023.collection.d.ts
+�   �       �   lib.es2023.d.ts
+�   �       �   lib.es2023.full.d.ts
+�   �       �   lib.es2023.intl.d.ts
+�   �       �   lib.es2024.arraybuffer.d.ts
+�   �       �   lib.es2024.collection.d.ts
+�   �       �   lib.es2024.d.ts
+�   �       �   lib.es2024.full.d.ts
+�   �       �   lib.es2024.object.d.ts
+�   �       �   lib.es2024.promise.d.ts
+�   �       �   lib.es2024.regexp.d.ts
+�   �       �   lib.es2024.sharedmemory.d.ts
+�   �       �   lib.es2024.string.d.ts
+�   �       �   lib.es5.d.ts
+�   �       �   lib.es6.d.ts
+�   �       �   lib.esnext.array.d.ts
+�   �       �   lib.esnext.collection.d.ts
+�   �       �   lib.esnext.d.ts
+�   �       �   lib.esnext.decorators.d.ts
+�   �       �   lib.esnext.disposable.d.ts
+�   �       �   lib.esnext.error.d.ts
+�   �       �   lib.esnext.float16.d.ts
+�   �       �   lib.esnext.full.d.ts
+�   �       �   lib.esnext.intl.d.ts
+�   �       �   lib.esnext.iterator.d.ts
+�   �       �   lib.esnext.promise.d.ts
+�   �       �   lib.esnext.sharedmemory.d.ts
+�   �       �   lib.scripthost.d.ts
+�   �       �   lib.webworker.asynciterable.d.ts
+�   �       �   lib.webworker.d.ts
+�   �       �   lib.webworker.importscripts.d.ts
+�   �       �   lib.webworker.iterable.d.ts
+�   �       �   tsc.js
+�   �       �   tsserver.js
+�   �       �   tsserverlibrary.d.ts
+�   �       �   tsserverlibrary.js
+�   �       �   typescript.d.ts
+�   �       �   typescript.js
+�   �       �   typesMap.json
+�   �       �   typingsInstaller.js
+�   �       �   watchGuard.js
+�   �       �   _tsc.js
+�   �       �   _tsserver.js
+�   �       �   _typingsInstaller.js
+�   �       �   
+�   �       +---cs
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---de
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---es
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---fr
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---it
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---ja
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---ko
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---pl
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---pt-br
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---ru
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---tr
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---zh-cn
+�   �       �       diagnosticMessages.generated.json
+�   �       �       
+�   �       +---zh-tw
+�   �               diagnosticMessages.generated.json
+�   �               
+�   +---undici-types
+�   �       agent.d.ts
+�   �       api.d.ts
+�   �       balanced-pool.d.ts
+�   �       cache.d.ts
+�   �       client.d.ts
+�   �       connector.d.ts
+�   �       content-type.d.ts
+�   �       cookies.d.ts
+�   �       diagnostics-channel.d.ts
+�   �       dispatcher.d.ts
+�   �       env-http-proxy-agent.d.ts
+�   �       errors.d.ts
+�   �       eventsource.d.ts
+�   �       fetch.d.ts
+�   �       file.d.ts
+�   �       filereader.d.ts
+�   �       formdata.d.ts
+�   �       global-dispatcher.d.ts
+�   �       global-origin.d.ts
+�   �       handlers.d.ts
+�   �       header.d.ts
+�   �       index.d.ts
+�   �       interceptors.d.ts
+�   �       LICENSE
+�   �       mock-agent.d.ts
+�   �       mock-client.d.ts
+�   �       mock-errors.d.ts
+�   �       mock-interceptor.d.ts
+�   �       mock-pool.d.ts
+�   �       package.json
+�   �       patch.d.ts
+�   �       pool-stats.d.ts
+�   �       pool.d.ts
+�   �       proxy-agent.d.ts
+�   �       readable.d.ts
+�   �       README.md
+�   �       retry-agent.d.ts
+�   �       retry-handler.d.ts
+�   �       util.d.ts
+�   �       webidl.d.ts
+�   �       websocket.d.ts
+�   �       
+�   +---update-browserslist-db
+�   �       check-npm-version.js
+�   �       cli.js
+�   �       index.d.ts
+�   �       index.js
+�   �       LICENSE
+�   �       package.json
+�   �       README.md
+�   �       utils.js
+�   �       
+�   +---use-callback-ref
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �       +---es2015
+�   �       �       assignRef.d.ts
+�   �       �       assignRef.js
+�   �       �       createRef.d.ts
+�   �       �       createRef.js
+�   �       �       index.d.ts
+�   �       �       index.js
+�   �       �       mergeRef.d.ts
+�   �       �       mergeRef.js
+�   �       �       refToCallback.d.ts
+�   �       �       refToCallback.js
+�   �       �       transformRef.d.ts
+�   �       �       transformRef.js
+�   �       �       types.d.ts
+�   �       �       types.js
+�   �       �       useMergeRef.d.ts
+�   �       �       useMergeRef.js
+�   �       �       useRef.d.ts
+�   �       �       useRef.js
+�   �       �       useTransformRef.d.ts
+�   �       �       useTransformRef.js
+�   �       �       
+�   �       +---es2019
+�   �       �       assignRef.d.ts
+�   �       �       assignRef.js
+�   �       �       createRef.d.ts
+�   �       �       createRef.js
+�   �       �       index.d.ts
+�   �       �       index.js
+�   �       �       mergeRef.d.ts
+�   �       �       mergeRef.js
+�   �       �       refToCallback.d.ts
+�   �       �       refToCallback.js
+�   �       �       transformRef.d.ts
+�   �       �       transformRef.js
+�   �       �       types.d.ts
+�   �       �       types.js
+�   �       �       useMergeRef.d.ts
+�   �       �       useMergeRef.js
+�   �       �       useRef.d.ts
+�   �       �       useRef.js
+�   �       �       useTransformRef.d.ts
+�   �       �       useTransformRef.js
+�   �       �       
+�   �       +---es5
+�   �               assignRef.d.ts
+�   �               assignRef.js
+�   �               createRef.d.ts
+�   �               createRef.js
+�   �               index.d.ts
+�   �               index.js
+�   �               mergeRef.d.ts
+�   �               mergeRef.js
+�   �               refToCallback.d.ts
+�   �               refToCallback.js
+�   �               transformRef.d.ts
+�   �               transformRef.js
+�   �               types.d.ts
+�   �               types.js
+�   �               useMergeRef.d.ts
+�   �               useMergeRef.js
+�   �               useRef.d.ts
+�   �               useRef.js
+�   �               useTransformRef.d.ts
+�   �               useTransformRef.js
+�   �               
+�   +---use-sidecar
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---dist
+�   �       +---es2015
+�   �       �       config.d.ts
+�   �       �       config.js
+�   �       �       env.d.ts
+�   �       �       env.js
+�   �       �       exports.d.ts
+�   �       �       exports.js
+�   �       �       hoc.d.ts
+�   �       �       hoc.js
+�   �       �       hook.d.ts
+�   �       �       hook.js
+�   �       �       index.d.ts
+�   �       �       index.js
+�   �       �       medium.d.ts
+�   �       �       medium.js
+�   �       �       renderProp.d.ts
+�   �       �       renderProp.js
+�   �       �       types.d.ts
+�   �       �       types.js
+�   �       �       
+�   �       +---es2019
+�   �       �       config.d.ts
+�   �       �       config.js
+�   �       �       env.d.ts
+�   �       �       env.js
+�   �       �       exports.d.ts
+�   �       �       exports.js
+�   �       �       hoc.d.ts
+�   �       �       hoc.js
+�   �       �       hook.d.ts
+�   �       �       hook.js
+�   �       �       index.d.ts
+�   �       �       index.js
+�   �       �       medium.d.ts
+�   �       �       medium.js
+�   �       �       renderProp.d.ts
+�   �       �       renderProp.js
+�   �       �       types.d.ts
+�   �       �       types.js
+�   �       �       
+�   �       +---es5
+�   �               config.d.ts
+�   �               config.js
+�   �               env.d.ts
+�   �               env.js
+�   �               exports.d.ts
+�   �               exports.js
+�   �               hoc.d.ts
+�   �               hoc.js
+�   �               hook.d.ts
+�   �               hook.js
+�   �               index.d.ts
+�   �               index.js
+�   �               medium.d.ts
+�   �               medium.js
+�   �               renderProp.d.ts
+�   �               renderProp.js
+�   �               types.d.ts
+�   �               types.js
+�   �               
+�   +---use-sync-external-store
+�   �   �   index.js
+�   �   �   LICENSE
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   with-selector.js
+�   �   �   
+�   �   +---cjs
+�   �   �   �   use-sync-external-store-shim.development.js
+�   �   �   �   use-sync-external-store-shim.native.development.js
+�   �   �   �   use-sync-external-store-shim.native.production.js
+�   �   �   �   use-sync-external-store-shim.production.js
+�   �   �   �   use-sync-external-store-with-selector.development.js
+�   �   �   �   use-sync-external-store-with-selector.production.js
+�   �   �   �   use-sync-external-store.development.js
+�   �   �   �   use-sync-external-store.production.js
+�   �   �   �   
+�   �   �   +---use-sync-external-store-shim
+�   �   �           with-selector.development.js
+�   �   �           with-selector.production.js
+�   �   �           
+�   �   +---shim
+�   �           index.js
+�   �           index.native.js
+�   �           with-selector.js
+�   �           
+�   +---vaul
+�   �   �   LICENSE.md
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   style.css
+�   �   �   
+�   �   +---dist
+�   �           index.d.mts
+�   �           index.d.ts
+�   �           index.js
+�   �           index.mjs
+�   �           
+�   +---victory-vendor
+�   �   �   CHANGELOG.md
+�   �   �   d3-array.d.ts
+�   �   �   d3-array.js
+�   �   �   d3-ease.d.ts
+�   �   �   d3-ease.js
+�   �   �   d3-interpolate.d.ts
+�   �   �   d3-interpolate.js
+�   �   �   d3-scale.d.ts
+�   �   �   d3-scale.js
+�   �   �   d3-shape.d.ts
+�   �   �   d3-shape.js
+�   �   �   d3-time.d.ts
+�   �   �   d3-time.js
+�   �   �   d3-timer.d.ts
+�   �   �   d3-timer.js
+�   �   �   package.json
+�   �   �   README.md
+�   �   �   
+�   �   +---es
+�   �   �       d3-array.js
+�   �   �       d3-color.js
+�   �   �       d3-ease.js
+�   �   �       d3-format.js
+�   �   �       d3-interpolate.js
+�   �   �       d3-path.js
+�   �   �       d3-scale.js
+�   �   �       d3-shape.js
+�   �   �       d3-time-format.js
+�   �   �       d3-time.js
+�   �   �       d3-timer.js
+�   �   �       d3-voronoi.js
+�   �   �       internmap.js
+�   �   �       
+�   �   +---lib
+�   �   �       d3-array.js
+�   �   �       d3-color.js
+�   �   �       d3-ease.js
+�   �   �       d3-format.js
+�   �   �       d3-interpolate.js
+�   �   �       d3-path.js
+�   �   �       d3-scale.js
+�   �   �       d3-shape.js
+�   �   �       d3-time-format.js
+�   �   �       d3-time.js
+�   �   �       d3-timer.js
+�   �   �       d3-voronoi.js
+�   �   �       internmap.js
+�   �   �       
+�   �   +---lib-vendor
+�   �       +---d3-array
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �       �   array.js
+�   �       �       �   ascending.js
+�   �       �       �   bin.js
+�   �       �       �   bisect.js
+�   �       �       �   bisector.js
+�   �       �       �   constant.js
+�   �       �       �   count.js
+�   �       �       �   cross.js
+�   �       �       �   cumsum.js
+�   �       �       �   descending.js
+�   �       �       �   deviation.js
+�   �       �       �   difference.js
+�   �       �       �   disjoint.js
+�   �       �       �   every.js
+�   �       �       �   extent.js
+�   �       �       �   filter.js
+�   �       �       �   fsum.js
+�   �       �       �   greatest.js
+�   �       �       �   greatestIndex.js
+�   �       �       �   group.js
+�   �       �       �   groupSort.js
+�   �       �       �   identity.js
+�   �       �       �   index.js
+�   �       �       �   intersection.js
+�   �       �       �   least.js
+�   �       �       �   leastIndex.js
+�   �       �       �   map.js
+�   �       �       �   max.js
+�   �       �       �   maxIndex.js
+�   �       �       �   mean.js
+�   �       �       �   median.js
+�   �       �       �   merge.js
+�   �       �       �   min.js
+�   �       �       �   minIndex.js
+�   �       �       �   mode.js
+�   �       �       �   nice.js
+�   �       �       �   number.js
+�   �       �       �   pairs.js
+�   �       �       �   permute.js
+�   �       �       �   quantile.js
+�   �       �       �   quickselect.js
+�   �       �       �   range.js
+�   �       �       �   rank.js
+�   �       �       �   reduce.js
+�   �       �       �   reverse.js
+�   �       �       �   scan.js
+�   �       �       �   shuffle.js
+�   �       �       �   some.js
+�   �       �       �   sort.js
+�   �       �       �   subset.js
+�   �       �       �   sum.js
+�   �       �       �   superset.js
+�   �       �       �   ticks.js
+�   �       �       �   transpose.js
+�   �       �       �   union.js
+�   �       �       �   variance.js
+�   �       �       �   zip.js
+�   �       �       �   
+�   �       �       +---threshold
+�   �       �               freedmanDiaconis.js
+�   �       �               scott.js
+�   �       �               sturges.js
+�   �       �               
+�   �       +---d3-color
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           color.js
+�   �       �           cubehelix.js
+�   �       �           define.js
+�   �       �           index.js
+�   �       �           lab.js
+�   �       �           math.js
+�   �       �           
+�   �       +---d3-ease
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           back.js
+�   �       �           bounce.js
+�   �       �           circle.js
+�   �       �           cubic.js
+�   �       �           elastic.js
+�   �       �           exp.js
+�   �       �           index.js
+�   �       �           linear.js
+�   �       �           math.js
+�   �       �           poly.js
+�   �       �           quad.js
+�   �       �           sin.js
+�   �       �           
+�   �       +---d3-format
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           defaultLocale.js
+�   �       �           exponent.js
+�   �       �           formatDecimal.js
+�   �       �           formatGroup.js
+�   �       �           formatNumerals.js
+�   �       �           formatPrefixAuto.js
+�   �       �           formatRounded.js
+�   �       �           formatSpecifier.js
+�   �       �           formatTrim.js
+�   �       �           formatTypes.js
+�   �       �           identity.js
+�   �       �           index.js
+�   �       �           locale.js
+�   �       �           precisionFixed.js
+�   �       �           precisionPrefix.js
+�   �       �           precisionRound.js
+�   �       �           
+�   �       +---d3-interpolate
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �       �   array.js
+�   �       �       �   basis.js
+�   �       �       �   basisClosed.js
+�   �       �       �   color.js
+�   �       �       �   constant.js
+�   �       �       �   cubehelix.js
+�   �       �       �   date.js
+�   �       �       �   discrete.js
+�   �       �       �   hcl.js
+�   �       �       �   hsl.js
+�   �       �       �   hue.js
+�   �       �       �   index.js
+�   �       �       �   lab.js
+�   �       �       �   number.js
+�   �       �       �   numberArray.js
+�   �       �       �   object.js
+�   �       �       �   piecewise.js
+�   �       �       �   quantize.js
+�   �       �       �   rgb.js
+�   �       �       �   round.js
+�   �       �       �   string.js
+�   �       �       �   value.js
+�   �       �       �   zoom.js
+�   �       �       �   
+�   �       �       +---transform
+�   �       �               decompose.js
+�   �       �               index.js
+�   �       �               parse.js
+�   �       �               
+�   �       +---d3-path
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           index.js
+�   �       �           path.js
+�   �       �           
+�   �       +---d3-scale
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           band.js
+�   �       �           colors.js
+�   �       �           constant.js
+�   �       �           continuous.js
+�   �       �           diverging.js
+�   �       �           identity.js
+�   �       �           index.js
+�   �       �           init.js
+�   �       �           linear.js
+�   �       �           log.js
+�   �       �           nice.js
+�   �       �           number.js
+�   �       �           ordinal.js
+�   �       �           pow.js
+�   �       �           quantile.js
+�   �       �           quantize.js
+�   �       �           radial.js
+�   �       �           sequential.js
+�   �       �           sequentialQuantile.js
+�   �       �           symlog.js
+�   �       �           threshold.js
+�   �       �           tickFormat.js
+�   �       �           time.js
+�   �       �           utcTime.js
+�   �       �           
+�   �       +---d3-shape
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �       �   arc.js
+�   �       �       �   area.js
+�   �       �       �   areaRadial.js
+�   �       �       �   array.js
+�   �       �       �   constant.js
+�   �       �       �   descending.js
+�   �       �       �   identity.js
+�   �       �       �   index.js
+�   �       �       �   line.js
+�   �       �       �   lineRadial.js
+�   �       �       �   link.js
+�   �       �       �   math.js
+�   �       �       �   noop.js
+�   �       �       �   pie.js
+�   �       �       �   point.js
+�   �       �       �   pointRadial.js
+�   �       �       �   stack.js
+�   �       �       �   symbol.js
+�   �       �       �   
+�   �       �       +---curve
+�   �       �       �       basis.js
+�   �       �       �       basisClosed.js
+�   �       �       �       basisOpen.js
+�   �       �       �       bump.js
+�   �       �       �       bundle.js
+�   �       �       �       cardinal.js
+�   �       �       �       cardinalClosed.js
+�   �       �       �       cardinalOpen.js
+�   �       �       �       catmullRom.js
+�   �       �       �       catmullRomClosed.js
+�   �       �       �       catmullRomOpen.js
+�   �       �       �       linear.js
+�   �       �       �       linearClosed.js
+�   �       �       �       monotone.js
+�   �       �       �       natural.js
+�   �       �       �       radial.js
+�   �       �       �       step.js
+�   �       �       �       
+�   �       �       +---offset
+�   �       �       �       diverging.js
+�   �       �       �       expand.js
+�   �       �       �       none.js
+�   �       �       �       silhouette.js
+�   �       �       �       wiggle.js
+�   �       �       �       
+�   �       �       +---order
+�   �       �       �       appearance.js
+�   �       �       �       ascending.js
+�   �       �       �       descending.js
+�   �       �       �       insideOut.js
+�   �       �       �       none.js
+�   �       �       �       reverse.js
+�   �       �       �       
+�   �       �       +---symbol
+�   �       �               asterisk.js
+�   �       �               circle.js
+�   �       �               cross.js
+�   �       �               diamond.js
+�   �       �               diamond2.js
+�   �       �               plus.js
+�   �       �               square.js
+�   �       �               square2.js
+�   �       �               star.js
+�   �       �               triangle.js
+�   �       �               triangle2.js
+�   �       �               wye.js
+�   �       �               x.js
+�   �       �               
+�   �       +---d3-time
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           day.js
+�   �       �           duration.js
+�   �       �           hour.js
+�   �       �           index.js
+�   �       �           interval.js
+�   �       �           millisecond.js
+�   �       �           minute.js
+�   �       �           month.js
+�   �       �           second.js
+�   �       �           ticks.js
+�   �       �           utcDay.js
+�   �       �           utcHour.js
+�   �       �           utcMinute.js
+�   �       �           utcMonth.js
+�   �       �           utcWeek.js
+�   �       �           utcYear.js
+�   �       �           week.js
+�   �       �           year.js
+�   �       �           
+�   �       +---d3-time-format
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           defaultLocale.js
+�   �       �           index.js
+�   �       �           isoFormat.js
+�   �       �           isoParse.js
+�   �       �           locale.js
+�   �       �           
+�   �       +---d3-timer
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           index.js
+�   �       �           interval.js
+�   �       �           timeout.js
+�   �       �           timer.js
+�   �       �           
+�   �       +---d3-voronoi
+�   �       �   �   LICENSE
+�   �       �   �   
+�   �       �   +---src
+�   �       �           Beach.js
+�   �       �           Cell.js
+�   �       �           Circle.js
+�   �       �           constant.js
+�   �       �           Diagram.js
+�   �       �           Edge.js
+�   �       �           index.js
+�   �       �           point.js
+�   �       �           RedBlackTree.js
+�   �       �           voronoi.js
+�   �       �           
+�   �       +---internmap
+�   �           �   LICENSE
+�   �           �   
+�   �           +---src
+�   �                   index.js
+�   �                   
+�   +---zod
+�       �   index.cjs
+�       �   index.d.cts
+�       �   index.d.ts
+�       �   index.js
+�       �   LICENSE
+�       �   package.json
+�       �   README.md
+�       �   
+�       +---src
+�       �   �   index.ts
+�       �   �   
+�       �   +---v3
+�       �   �   �   errors.ts
+�       �   �   �   external.ts
+�       �   �   �   index.ts
+�       �   �   �   standard-schema.ts
+�       �   �   �   types.ts
+�       �   �   �   ZodError.ts
+�       �   �   �   
+�       �   �   +---benchmarks
+�       �   �   �       datetime.ts
+�       �   �   �       discriminatedUnion.ts
+�       �   �   �       index.ts
+�       �   �   �       ipv4.ts
+�       �   �   �       object.ts
+�       �   �   �       primitives.ts
+�       �   �   �       realworld.ts
+�       �   �   �       string.ts
+�       �   �   �       union.ts
+�       �   �   �       
+�       �   �   +---helpers
+�       �   �   �       enumUtil.ts
+�       �   �   �       errorUtil.ts
+�       �   �   �       parseUtil.ts
+�       �   �   �       partialUtil.ts
+�       �   �   �       typeAliases.ts
+�       �   �   �       util.ts
+�       �   �   �       
+�       �   �   +---locales
+�       �   �   �       en.ts
+�       �   �   �       
+�       �   �   +---tests
+�       �   �           all-errors.test.ts
+�       �   �           anyunknown.test.ts
+�       �   �           array.test.ts
+�       �   �           async-parsing.test.ts
+�       �   �           async-refinements.test.ts
+�       �   �           base.test.ts
+�       �   �           bigint.test.ts
+�       �   �           branded.test.ts
+�       �   �           catch.test.ts
+�       �   �           coerce.test.ts
+�       �   �           complex.test.ts
+�       �   �           custom.test.ts
+�       �   �           date.test.ts
+�       �   �           deepmasking.test.ts
+�       �   �           default.test.ts
+�       �   �           description.test.ts
+�       �   �           discriminated-unions.test.ts
+�       �   �           enum.test.ts
+�       �   �           error.test.ts
+�       �   �           firstparty.test.ts
+�       �   �           firstpartyschematypes.test.ts
+�       �   �           function.test.ts
+�       �   �           generics.test.ts
+�       �   �           instanceof.test.ts
+�       �   �           intersection.test.ts
+�       �   �           language-server.source.ts
+�       �   �           language-server.test.ts
+�       �   �           literal.test.ts
+�       �   �           map.test.ts
+�       �   �           masking.test.ts
+�       �   �           mocker.test.ts
+�       �   �           Mocker.ts
+�       �   �           nan.test.ts
+�       �   �           nativeEnum.test.ts
+�       �   �           nullable.test.ts
+�       �   �           number.test.ts
+�       �   �           object-augmentation.test.ts
+�       �   �           object-in-es5-env.test.ts
+�       �   �           object.test.ts
+�       �   �           optional.test.ts
+�       �   �           parser.test.ts
+�       �   �           parseUtil.test.ts
+�       �   �           partials.test.ts
+�       �   �           pickomit.test.ts
+�       �   �           pipeline.test.ts
+�       �   �           preprocess.test.ts
+�       �   �           primitive.test.ts
+�       �   �           promise.test.ts
+�       �   �           readonly.test.ts
+�       �   �           record.test.ts
+�       �   �           recursive.test.ts
+�       �   �           refine.test.ts
+�       �   �           safeparse.test.ts
+�       �   �           set.test.ts
+�       �   �           standard-schema.test.ts
+�       �   �           string.test.ts
+�       �   �           transformer.test.ts
+�       �   �           tuple.test.ts
+�       �   �           unions.test.ts
+�       �   �           validations.test.ts
+�       �   �           void.test.ts
+�       �   �           
+�       �   +---v4
+�       �   �   �   index.ts
+�       �   �   �   
+�       �   �   +---classic
+�       �   �   �   �   checks.ts
+�       �   �   �   �   coerce.ts
+�       �   �   �   �   compat.ts
+�       �   �   �   �   errors.ts
+�       �   �   �   �   external.ts
+�       �   �   �   �   index.ts
+�       �   �   �   �   iso.ts
+�       �   �   �   �   parse.ts
+�       �   �   �   �   schemas.ts
+�       �   �   �   �   
+�       �   �   �   +---tests
+�       �   �   �           anyunknown.test.ts
+�       �   �   �           array.test.ts
+�       �   �   �           assignability.test.ts
+�       �   �   �           async-parsing.test.ts
+�       �   �   �           async-refinements.test.ts
+�       �   �   �           base.test.ts
+�       �   �   �           bigint.test.ts
+�       �   �   �           brand.test.ts
+�       �   �   �           catch.test.ts
+�       �   �   �           coalesce.test.ts
+�       �   �   �           coerce.test.ts
+�       �   �   �           continuability.test.ts
+�       �   �   �           custom.test.ts
+�       �   �   �           date.test.ts
+�       �   �   �           datetime.test.ts
+�       �   �   �           default.test.ts
+�       �   �   �           description.test.ts
+�       �   �   �           discriminated-unions.test.ts
+�       �   �   �           enum.test.ts
+�       �   �   �           error-utils.test.ts
+�       �   �   �           error.test.ts
+�       �   �   �           file.test.ts
+�       �   �   �           firstparty.test.ts
+�       �   �   �           function.test.ts
+�       �   �   �           generics.test.ts
+�       �   �   �           index.test.ts
+�       �   �   �           instanceof.test.ts
+�       �   �   �           intersection.test.ts
+�       �   �   �           json.test.ts
+�       �   �   �           lazy.test.ts
+�       �   �   �           literal.test.ts
+�       �   �   �           map.test.ts
+�       �   �   �           nan.test.ts
+�       �   �   �           nested-refine.test.ts
+�       �   �   �           nonoptional.test.ts
+�       �   �   �           nullable.test.ts
+�       �   �   �           number.test.ts
+�       �   �   �           object.test.ts
+�       �   �   �           optional.test.ts
+�       �   �   �           partial.test.ts
+�       �   �   �           pickomit.test.ts
+�       �   �   �           pipe.test.ts
+�       �   �   �           prefault.test.ts
+�       �   �   �           preprocess.test.ts
+�       �   �   �           primitive.test.ts
+�       �   �   �           promise.test.ts
+�       �   �   �           prototypes.test.ts
+�       �   �   �           readonly.test.ts
+�       �   �   �           record.test.ts
+�       �   �   �           recursive-types.test.ts
+�       �   �   �           refine.test.ts
+�       �   �   �           registries.test.ts
+�       �   �   �           set.test.ts
+�       �   �   �           standard-schema.test.ts
+�       �   �   �           string-formats.test.ts
+�       �   �   �           string.test.ts
+�       �   �   �           stringbool.test.ts
+�       �   �   �           template-literal.test.ts
+�       �   �   �           to-json-schema.test.ts
+�       �   �   �           transform.test.ts
+�       �   �   �           tuple.test.ts
+�       �   �   �           union.test.ts
+�       �   �   �           validations.test.ts
+�       �   �   �           void.test.ts
+�       �   �   �           
+�       �   �   +---core
+�       �   �   �   �   api.ts
+�       �   �   �   �   checks.ts
+�       �   �   �   �   config.ts
+�       �   �   �   �   core.ts
+�       �   �   �   �   doc.ts
+�       �   �   �   �   errors.ts
+�       �   �   �   �   function.ts
+�       �   �   �   �   index.ts
+�       �   �   �   �   json-schema.ts
+�       �   �   �   �   parse.ts
+�       �   �   �   �   regexes.ts
+�       �   �   �   �   registries.ts
+�       �   �   �   �   schemas.ts
+�       �   �   �   �   standard-schema.ts
+�       �   �   �   �   to-json-schema.ts
+�       �   �   �   �   util.ts
+�       �   �   �   �   versions.ts
+�       �   �   �   �   zsf.ts
+�       �   �   �   �   
+�       �   �   �   +---tests
+�       �   �   �       �   index.test.ts
+�       �   �   �       �   
+�       �   �   �       +---locales
+�       �   �   �               be.test.ts
+�       �   �   �               en.test.ts
+�       �   �   �               ru.test.ts
+�       �   �   �               tr.test.ts
+�       �   �   �               
+�       �   �   +---locales
+�       �   �   �       ar.ts
+�       �   �   �       az.ts
+�       �   �   �       be.ts
+�       �   �   �       ca.ts
+�       �   �   �       cs.ts
+�       �   �   �       de.ts
+�       �   �   �       en.ts
+�       �   �   �       eo.ts
+�       �   �   �       es.ts
+�       �   �   �       fa.ts
+�       �   �   �       fi.ts
+�       �   �   �       fr-CA.ts
+�       �   �   �       fr.ts
+�       �   �   �       he.ts
+�       �   �   �       hu.ts
+�       �   �   �       id.ts
+�       �   �   �       index.ts
+�       �   �   �       it.ts
+�       �   �   �       ja.ts
+�       �   �   �       kh.ts
+�       �   �   �       ko.ts
+�       �   �   �       mk.ts
+�       �   �   �       ms.ts
+�       �   �   �       nl.ts
+�       �   �   �       no.ts
+�       �   �   �       ota.ts
+�       �   �   �       pl.ts
+�       �   �   �       ps.ts
+�       �   �   �       pt.ts
+�       �   �   �       ru.ts
+�       �   �   �       sl.ts
+�       �   �   �       sv.ts
+�       �   �   �       ta.ts
+�       �   �   �       th.ts
+�       �   �   �       tr.ts
+�       �   �   �       ua.ts
+�       �   �   �       ur.ts
+�       �   �   �       vi.ts
+�       �   �   �       zh-CN.ts
+�       �   �   �       zh-TW.ts
+�       �   �   �       
+�       �   �   +---mini
+�       �   �       �   checks.ts
+�       �   �       �   coerce.ts
+�       �   �       �   external.ts
+�       �   �       �   index.ts
+�       �   �       �   iso.ts
+�       �   �       �   parse.ts
+�       �   �       �   schemas.ts
+�       �   �       �   
+�       �   �       +---tests
+�       �   �               assignability.test.ts
+�       �   �               brand.test.ts
+�       �   �               checks.test.ts
+�       �   �               computed.test.ts
+�       �   �               error.test.ts
+�       �   �               functions.test.ts
+�       �   �               index.test.ts
+�       �   �               number.test.ts
+�       �   �               object.test.ts
+�       �   �               prototypes.test.ts
+�       �   �               recursive-types.test.ts
+�       �   �               string.test.ts
+�       �   �               
+�       �   +---v4-mini
+�       �           index.ts
+�       �           
+�       +---v3
+�       �   �   errors.cjs
+�       �   �   errors.d.cts
+�       �   �   errors.d.ts
+�       �   �   errors.js
+�       �   �   external.cjs
+�       �   �   external.d.cts
+�       �   �   external.d.ts
+�       �   �   external.js
+�       �   �   index.cjs
+�       �   �   index.d.cts
+�       �   �   index.d.ts
+�       �   �   index.js
+�       �   �   standard-schema.cjs
+�       �   �   standard-schema.d.cts
+�       �   �   standard-schema.d.ts
+�       �   �   standard-schema.js
+�       �   �   types.cjs
+�       �   �   types.d.cts
+�       �   �   types.d.ts
+�       �   �   types.js
+�       �   �   ZodError.cjs
+�       �   �   ZodError.d.cts
+�       �   �   ZodError.d.ts
+�       �   �   ZodError.js
+�       �   �   
+�       �   +---helpers
+�       �   �       enumUtil.cjs
+�       �   �       enumUtil.d.cts
+�       �   �       enumUtil.d.ts
+�       �   �       enumUtil.js
+�       �   �       errorUtil.cjs
+�       �   �       errorUtil.d.cts
+�       �   �       errorUtil.d.ts
+�       �   �       errorUtil.js
+�       �   �       parseUtil.cjs
+�       �   �       parseUtil.d.cts
+�       �   �       parseUtil.d.ts
+�       �   �       parseUtil.js
+�       �   �       partialUtil.cjs
+�       �   �       partialUtil.d.cts
+�       �   �       partialUtil.d.ts
+�       �   �       partialUtil.js
+�       �   �       typeAliases.cjs
+�       �   �       typeAliases.d.cts
+�       �   �       typeAliases.d.ts
+�       �   �       typeAliases.js
+�       �   �       util.cjs
+�       �   �       util.d.cts
+�       �   �       util.d.ts
+�       �   �       util.js
+�       �   �       
+�       �   +---locales
+�       �           en.cjs
+�       �           en.d.cts
+�       �           en.d.ts
+�       �           en.js
+�       �           
+�       +---v4
+�       �   �   index.cjs
+�       �   �   index.d.cts
+�       �   �   index.d.ts
+�       �   �   index.js
+�       �   �   
+�       �   +---classic
+�       �   �       checks.cjs
+�       �   �       checks.d.cts
+�       �   �       checks.d.ts
+�       �   �       checks.js
+�       �   �       coerce.cjs
+�       �   �       coerce.d.cts
+�       �   �       coerce.d.ts
+�       �   �       coerce.js
+�       �   �       compat.cjs
+�       �   �       compat.d.cts
+�       �   �       compat.d.ts
+�       �   �       compat.js
+�       �   �       errors.cjs
+�       �   �       errors.d.cts
+�       �   �       errors.d.ts
+�       �   �       errors.js
+�       �   �       external.cjs
+�       �   �       external.d.cts
+�       �   �       external.d.ts
+�       �   �       external.js
+�       �   �       index.cjs
+�       �   �       index.d.cts
+�       �   �       index.d.ts
+�       �   �       index.js
+�       �   �       iso.cjs
+�       �   �       iso.d.cts
+�       �   �       iso.d.ts
+�       �   �       iso.js
+�       �   �       parse.cjs
+�       �   �       parse.d.cts
+�       �   �       parse.d.ts
+�       �   �       parse.js
+�       �   �       schemas.cjs
+�       �   �       schemas.d.cts
+�       �   �       schemas.d.ts
+�       �   �       schemas.js
+�       �   �       
+�       �   +---core
+�       �   �       api.cjs
+�       �   �       api.d.cts
+�       �   �       api.d.ts
+�       �   �       api.js
+�       �   �       checks.cjs
+�       �   �       checks.d.cts
+�       �   �       checks.d.ts
+�       �   �       checks.js
+�       �   �       core.cjs
+�       �   �       core.d.cts
+�       �   �       core.d.ts
+�       �   �       core.js
+�       �   �       doc.cjs
+�       �   �       doc.d.cts
+�       �   �       doc.d.ts
+�       �   �       doc.js
+�       �   �       errors.cjs
+�       �   �       errors.d.cts
+�       �   �       errors.d.ts
+�       �   �       errors.js
+�       �   �       function.cjs
+�       �   �       function.d.cts
+�       �   �       function.d.ts
+�       �   �       function.js
+�       �   �       index.cjs
+�       �   �       index.d.cts
+�       �   �       index.d.ts
+�       �   �       index.js
+�       �   �       json-schema.cjs
+�       �   �       json-schema.d.cts
+�       �   �       json-schema.d.ts
+�       �   �       json-schema.js
+�       �   �       parse.cjs
+�       �   �       parse.d.cts
+�       �   �       parse.d.ts
+�       �   �       parse.js
+�       �   �       regexes.cjs
+�       �   �       regexes.d.cts
+�       �   �       regexes.d.ts
+�       �   �       regexes.js
+�       �   �       registries.cjs
+�       �   �       registries.d.cts
+�       �   �       registries.d.ts
+�       �   �       registries.js
+�       �   �       schemas.cjs
+�       �   �       schemas.d.cts
+�       �   �       schemas.d.ts
+�       �   �       schemas.js
+�       �   �       standard-schema.cjs
+�       �   �       standard-schema.d.cts
+�       �   �       standard-schema.d.ts
+�       �   �       standard-schema.js
+�       �   �       to-json-schema.cjs
+�       �   �       to-json-schema.d.cts
+�       �   �       to-json-schema.d.ts
+�       �   �       to-json-schema.js
+�       �   �       util.cjs
+�       �   �       util.d.cts
+�       �   �       util.d.ts
+�       �   �       util.js
+�       �   �       versions.cjs
+�       �   �       versions.d.cts
+�       �   �       versions.d.ts
+�       �   �       versions.js
+�       �   �       
+�       �   +---locales
+�       �   �       ar.cjs
+�       �   �       ar.d.cts
+�       �   �       ar.d.ts
+�       �   �       ar.js
+�       �   �       az.cjs
+�       �   �       az.d.cts
+�       �   �       az.d.ts
+�       �   �       az.js
+�       �   �       be.cjs
+�       �   �       be.d.cts
+�       �   �       be.d.ts
+�       �   �       be.js
+�       �   �       ca.cjs
+�       �   �       ca.d.cts
+�       �   �       ca.d.ts
+�       �   �       ca.js
+�       �   �       cs.cjs
+�       �   �       cs.d.cts
+�       �   �       cs.d.ts
+�       �   �       cs.js
+�       �   �       de.cjs
+�       �   �       de.d.cts
+�       �   �       de.d.ts
+�       �   �       de.js
+�       �   �       en.cjs
+�       �   �       en.d.cts
+�       �   �       en.d.ts
+�       �   �       en.js
+�       �   �       eo.cjs
+�       �   �       eo.d.cts
+�       �   �       eo.d.ts
+�       �   �       eo.js
+�       �   �       es.cjs
+�       �   �       es.d.cts
+�       �   �       es.d.ts
+�       �   �       es.js
+�       �   �       fa.cjs
+�       �   �       fa.d.cts
+�       �   �       fa.d.ts
+�       �   �       fa.js
+�       �   �       fi.cjs
+�       �   �       fi.d.cts
+�       �   �       fi.d.ts
+�       �   �       fi.js
+�       �   �       fr-CA.cjs
+�       �   �       fr-CA.d.cts
+�       �   �       fr-CA.d.ts
+�       �   �       fr-CA.js
+�       �   �       fr.cjs
+�       �   �       fr.d.cts
+�       �   �       fr.d.ts
+�       �   �       fr.js
+�       �   �       he.cjs
+�       �   �       he.d.cts
+�       �   �       he.d.ts
+�       �   �       he.js
+�       �   �       hu.cjs
+�       �   �       hu.d.cts
+�       �   �       hu.d.ts
+�       �   �       hu.js
+�       �   �       id.cjs
+�       �   �       id.d.cts
+�       �   �       id.d.ts
+�       �   �       id.js
+�       �   �       index.cjs
+�       �   �       index.d.cts
+�       �   �       index.d.ts
+�       �   �       index.js
+�       �   �       it.cjs
+�       �   �       it.d.cts
+�       �   �       it.d.ts
+�       �   �       it.js
+�       �   �       ja.cjs
+�       �   �       ja.d.cts
+�       �   �       ja.d.ts
+�       �   �       ja.js
+�       �   �       kh.cjs
+�       �   �       kh.d.cts
+�       �   �       kh.d.ts
+�       �   �       kh.js
+�       �   �       ko.cjs
+�       �   �       ko.d.cts
+�       �   �       ko.d.ts
+�       �   �       ko.js
+�       �   �       mk.cjs
+�       �   �       mk.d.cts
+�       �   �       mk.d.ts
+�       �   �       mk.js
+�       �   �       ms.cjs
+�       �   �       ms.d.cts
+�       �   �       ms.d.ts
+�       �   �       ms.js
+�       �   �       nl.cjs
+�       �   �       nl.d.cts
+�       �   �       nl.d.ts
+�       �   �       nl.js
+�       �   �       no.cjs
+�       �   �       no.d.cts
+�       �   �       no.d.ts
+�       �   �       no.js
+�       �   �       ota.cjs
+�       �   �       ota.d.cts
+�       �   �       ota.d.ts
+�       �   �       ota.js
+�       �   �       pl.cjs
+�       �   �       pl.d.cts
+�       �   �       pl.d.ts
+�       �   �       pl.js
+�       �   �       ps.cjs
+�       �   �       ps.d.cts
+�       �   �       ps.d.ts
+�       �   �       ps.js
+�       �   �       pt.cjs
+�       �   �       pt.d.cts
+�       �   �       pt.d.ts
+�       �   �       pt.js
+�       �   �       ru.cjs
+�       �   �       ru.d.cts
+�       �   �       ru.d.ts
+�       �   �       ru.js
+�       �   �       sl.cjs
+�       �   �       sl.d.cts
+�       �   �       sl.d.ts
+�       �   �       sl.js
+�       �   �       sv.cjs
+�       �   �       sv.d.cts
+�       �   �       sv.d.ts
+�       �   �       sv.js
+�       �   �       ta.cjs
+�       �   �       ta.d.cts
+�       �   �       ta.d.ts
+�       �   �       ta.js
+�       �   �       th.cjs
+�       �   �       th.d.cts
+�       �   �       th.d.ts
+�       �   �       th.js
+�       �   �       tr.cjs
+�       �   �       tr.d.cts
+�       �   �       tr.d.ts
+�       �   �       tr.js
+�       �   �       ua.cjs
+�       �   �       ua.d.cts
+�       �   �       ua.d.ts
+�       �   �       ua.js
+�       �   �       ur.cjs
+�       �   �       ur.d.cts
+�       �   �       ur.d.ts
+�       �   �       ur.js
+�       �   �       vi.cjs
+�       �   �       vi.d.cts
+�       �   �       vi.d.ts
+�       �   �       vi.js
+�       �   �       zh-CN.cjs
+�       �   �       zh-CN.d.cts
+�       �   �       zh-CN.d.ts
+�       �   �       zh-CN.js
+�       �   �       zh-TW.cjs
+�       �   �       zh-TW.d.cts
+�       �   �       zh-TW.d.ts
+�       �   �       zh-TW.js
+�       �   �       
+�       �   +---mini
+�       �           checks.cjs
+�       �           checks.d.cts
+�       �           checks.d.ts
+�       �           checks.js
+�       �           coerce.cjs
+�       �           coerce.d.cts
+�       �           coerce.d.ts
+�       �           coerce.js
+�       �           external.cjs
+�       �           external.d.cts
+�       �           external.d.ts
+�       �           external.js
+�       �           index.cjs
+�       �           index.d.cts
+�       �           index.d.ts
+�       �           index.js
+�       �           iso.cjs
+�       �           iso.d.cts
+�       �           iso.d.ts
+�       �           iso.js
+�       �           parse.cjs
+�       �           parse.d.cts
+�       �           parse.d.ts
+�       �           parse.js
+�       �           schemas.cjs
+�       �           schemas.d.cts
+�       �           schemas.d.ts
+�       �           schemas.js
+�       �           
+�       +---v4-mini
+�               index.cjs
+�               index.d.cts
+�               index.d.ts
+�               index.js
+�               
++---public
+�       apple-icon.png
+�       icon-dark-32x32.png
+�       icon-light-32x32.png
+�       icon.svg
+�       placeholder-logo.png
+�       placeholder-logo.svg
+�       placeholder-user.jpg
+�       placeholder.jpg
+�       placeholder.svg
+�       
++---styles
+�       globals.css
+�       
++---types
+        game.ts
+        
